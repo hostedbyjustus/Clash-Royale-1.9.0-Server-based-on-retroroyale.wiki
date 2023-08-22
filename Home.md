@@ -1,3 +1,3 @@
-Welcome to the Clash Royale 1.9.0 - 1.9.2 Server wiki!
+Welcome to the Clash Royale 1.9.0 - 1.9.3 Server wiki!
 
 Tutorials may come later...
